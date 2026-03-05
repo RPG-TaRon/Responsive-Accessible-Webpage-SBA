@@ -1,24 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Accessible Design Co</title>
-    <link rel="stylesheet" href="styless.css">
-</head>
-<body>
-    <header> 
-        <div>Accessible Design Co</div>
-    <nav class="site-nav" role="navigation" aria-label="Primary navigation">
+    <link rel="stylesheet" href="styless.css" />
+  </head>
+  <body>
+    <a href="#main-content">Skip to main content</a>
+    <header>
+      <h2 class="site-title">Accessible Design Co</h2>
+      <nav class="site-nav" role="navigation" aria-label="Primary navigation">
         <ul class="nav-list">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-    </nav>
+      </nav>
     </header>
-    <main></main>
-    
-</body>
+    <main id="main-content">
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <h1 id="hero-title">Next Generation Accessible Web Design</h1>
+          <p>We craft anime styled visuals that are accessible to everyone!</p>
+          <a class="button" href="#contact">Summon us</a>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://i.pinimg.com/originals/2f/d5/0d/2fd50d259b0bdfc90dbbb1360d3a366d.jpg"
+            alt="a glowing neon cyberpunk alley with futuristic lights at night"
+            width="500"
+          />
+        </div>
+      </section>
+      <section id="about">
+        <h2>About Us</h2>
+        <p>Anime-inspired visuals with accessibility</p>
+      </section>
+      <section id="services">
+        <h2>Services</h2>
+        <p>We are here to meet your accessible needs with an anime style</p>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>Contact us for more information</p>
+      </section>
+    </main>
+  </body>
 </html>
