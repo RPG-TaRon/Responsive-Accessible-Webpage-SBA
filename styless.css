@@ -65,6 +65,16 @@ body {
     }
 }
 
+.service-article {
+    border: 1px solid #22d3ee;
+    padding: 20px;
+    background-color: #0b0b1a;
+}
+
+.service-article:hover {
+    box-shadow: 0 0 10px #22d3ee;
+}
+
 input:focus, textarea:focus {
     outline: 3px solid #22d3ee
 }
@@ -85,4 +95,25 @@ label {
 input, textarea {
     width: 100%;
     padding: 8px;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    border-top: solid #22d3ee;
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        gap: 40px
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.button:hover {
+     box-shadow: 0 0 10px #22d3ee;
 }
