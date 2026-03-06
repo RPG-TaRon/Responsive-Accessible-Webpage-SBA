@@ -40,11 +40,57 @@
       </section>
       <section id="services">
         <h2>Services</h2>
-        <p>We are here to meet your accessible needs with an anime style</p>
+        <div class="services-grid">
+          <article class="service-article">
+            <h3>Cyberpunk UI Design</h3>
+            <p>
+              We craft neon-inspired interfaces that feel straight out of a
+              futuristic anime city.
+            </p>
+          </article>
+
+          <article class="service-article">
+            <h3>Interactive Game Layouts</h3>
+            <p>
+              Dynamic layouts designed to feel like immersive game dashboards
+              and control panels.
+            </p>
+          </article>
+
+          <article class="service-article">
+            <h3>Responsive Web Systems</h3>
+            <p>
+              Our designs adapt seamlessly from mobile devices to ultra-wide
+              gaming displays.
+            </p>
+          </article>
+
+          <article class="service-article">
+            <h3>Digital Experience Optimization</h3>
+            <p>
+              We enhance usability, speed, and navigation so every user can
+              explore your site effortlessly.
+            </p>
+          </article>
+        </div>
       </section>
       <section id="contact">
         <h2>Contact</h2>
-        <p>Contact us for more information</p>
+        <p id="contact-help">Fill out the form and send a message</p>
+        <form aria-describedby="contact-help">
+            <div>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name">
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email">
+            </div>
+            <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message"></textarea>
+            </div>
+        </form>
       </section>
     </main>
   </body>
