@@ -117,3 +117,12 @@ footer {
 .button:hover {
      box-shadow: 0 0 10px #22d3ee;
 }
+
+.button2:hover {
+    box-shadow: 0 0 10px #22d3ee;
+    cursor: pointer;
+}
+
+.button2:active {
+    opacity: 0.5;
+}
